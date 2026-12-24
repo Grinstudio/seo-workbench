@@ -1,0 +1,247 @@
+{
+ "site": "example",
+ "snapshot": "2026-12-22",
+ "update": {
+  "name": "core-2026-12",
+  "type": "core",
+  "preannounced": "2026-11-24",
+  "released": "2026-12-02",
+  "completed": "2026-12-18",
+  "focus": "relevance for longer and more complex questions, personalized results"
+ },
+ "before": "2026-11-25..2026-12-01",
+ "after": "2026-12-19..2026-12-25",
+ "clean": "2026-11-25..2026-12-01",
+ "last_day": "2026-12-19",
+ "after_ready": false,
+ "overlaps": [
+  "spam-2026-12"
+ ],
+ "segments": [
+  {
+   "kind": "site",
+   "object": "example.com",
+   "before": [
+    314,
+    5180
+   ],
+   "after": null,
+   "clean": [
+    314,
+    5180
+   ],
+   "worst_normal_week": 0.89,
+   "verdict": "мало данных"
+  },
+  {
+   "kind": "language",
+   "object": "en",
+   "before": [
+    195,
+    4081
+   ],
+   "after": null,
+   "clean": [
+    195,
+    4081
+   ],
+   "worst_normal_week": 0.88,
+   "verdict": "мало данных"
+  },
+  {
+   "kind": "language",
+   "object": "de",
+   "before": [
+    54,
+    826
+   ],
+   "after": null,
+   "clean": [
+    54,
+    826
+   ],
+   "worst_normal_week": 0.76,
+   "verdict": "мало данных"
+  },
+  {
+   "kind": "folder",
+   "object": "/guides/",
+   "before": [
+    163,
+    3470
+   ],
+   "after": null,
+   "clean": [
+    163,
+    3470
+   ],
+   "worst_normal_week": 0.93,
+   "verdict": "мало данных"
+  },
+  {
+   "kind": "folder",
+   "object": "/blog/",
+   "before": [
+    60,
+    1192
+   ],
+   "after": null,
+   "clean": [
+    60,
+    1192
+   ],
+   "worst_normal_week": 0.74,
+   "verdict": "мало данных"
+  },
+  {
+   "kind": "country",
+   "object": "deu",
+   "before": [
+    103,
+    1831
+   ],
+   "after": null,
+   "clean": [
+    103,
+    1831
+   ],
+   "worst_normal_week": 0.91,
+   "verdict": "мало данных"
+  },
+  {
+   "kind": "country",
+   "object": "usa",
+   "before": [
+    97,
+    1541
+   ],
+   "after": null,
+   "clean": [
+    97,
+    1541
+   ],
+   "worst_normal_week": 0.85,
+   "verdict": "мало данных"
+  },
+  {
+   "kind": "country",
+   "object": "gbr",
+   "before": [
+    62,
+    1008
+   ],
+   "after": null,
+   "clean": [
+    62,
+    1008
+   ],
+   "worst_normal_week": 0.88,
+   "verdict": "мало данных"
+  },
+  {
+   "kind": "country",
+   "object": "est",
+   "before": [
+    47,
+    762
+   ],
+   "after": null,
+   "clean": [
+    47,
+    762
+   ],
+   "worst_normal_week": 0.84,
+   "verdict": "мало данных"
+  },
+  {
+   "kind": "page",
+   "object": "https://example.com/en/guides/tent-pitching/",
+   "before": [
+    45,
+    735
+   ],
+   "after": null,
+   "clean": [
+    45,
+    735
+   ],
+   "worst_normal_week": 0.94,
+   "verdict": "мало данных"
+  },
+  {
+   "kind": "page",
+   "object": "https://example.com/en/guides/layering/",
+   "before": [
+    30,
+    714
+   ],
+   "after": null,
+   "clean": [
+    30,
+    714
+   ],
+   "worst_normal_week": 0.97,
+   "verdict": "мало данных"
+  },
+  {
+   "kind": "page",
+   "object": "https://example.com/en/guides/water-filter/",
+   "before": [
+    15,
+    576
+   ],
+   "after": null,
+   "clean": [
+    15,
+    576
+   ],
+   "worst_normal_week": 0.97,
+   "verdict": "мало данных"
+  },
+  {
+   "kind": "page",
+   "object": "https://example.com/en/guides/knots/",
+   "before": [
+    7,
+    412
+   ],
+   "after": null,
+   "clean": [
+    7,
+    412
+   ],
+   "worst_normal_week": 0.95,
+   "verdict": "мало данных"
+  },
+  {
+   "kind": "page",
+   "object": "https://example.com/en/blog/gear-list-2026/",
+   "before": [
+    16,
+    404
+   ],
+   "after": null,
+   "clean": [
+    16,
+    404
+   ],
+   "worst_normal_week": 0.7,
+   "verdict": "мало данных"
+  },
+  {
+   "kind": "page",
+   "object": "https://example.com/de/guides/zelt-aufbauen/",
+   "before": [
+    25,
+    310
+   ],
+   "after": null,
+   "clean": [
+    25,
+    310
+   ],
+   "worst_normal_week": 0.95,
+   "verdict": "мало данных"
+  }
+ ]
+}

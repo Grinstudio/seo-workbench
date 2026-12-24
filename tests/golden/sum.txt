@@ -1,0 +1,20 @@
+/tent|zelt/ queries=24 clicks=694 impressions=10733 ctr=0.0647 pos_weighted=5.7 per_month_impr=3578
+  how to pitch a tent | 2397 | 4.01
+  zelt aufbauen | 1799 | 2.69
+  tent pitching guide | 1654 | 3.2
+  tent setup tips | 1472 | 8.25
+  zelt aufbauen anleitung | 864 | 4.37
+  pitch tent in wind | 851 | 9.16
+  tent guy lines | 439 | 12.63
+  zelt bei wind aufbauen | 433 | 10.19
+  how to pitch a tent reddit | 105 | 7.4
+  how to pitch a tent for beginners | 97 | 7.01
+  how to pitch a tent uk | 96 | 7.06
+  why does my tent leak | 75 | 11.55
+  tent pitching guide for beginners | 72 | 6.45
+  tent pitching guide reddit | 69 | 6.24
+  tent pitching guide uk | 65 | 6.1
+  page https://example.com/en/guides/tent-pitching/ | 6857
+  page https://example.com/de/guides/zelt-aufbauen/ | 3096
+  page https://example.com/en/blog/gear-list-2026/ | 550
+  page https://example.com/ | 230

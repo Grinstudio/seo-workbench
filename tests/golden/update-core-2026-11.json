@@ -1,0 +1,440 @@
+{
+ "site": "example",
+ "snapshot": "2026-12-22",
+ "update": {
+  "name": "core-2026-11",
+  "type": "core",
+  "released": "2026-11-10",
+  "completed": "2026-11-24"
+ },
+ "before": "2026-11-03..2026-11-09",
+ "after": "2026-11-25..2026-12-01",
+ "clean": "2026-11-03..2026-11-09",
+ "last_day": "2026-12-19",
+ "after_ready": true,
+ "overlaps": [],
+ "segments": [
+  {
+   "kind": "site",
+   "object": "example.com",
+   "before": [
+    415,
+    6731
+   ],
+   "after": [
+    314,
+    5180
+   ],
+   "clean": [
+    415,
+    6731
+   ],
+   "worst_normal_week": 0.95,
+   "ratio": 0.77,
+   "step": 0.94,
+   "verdict": "признаков нет"
+  },
+  {
+   "kind": "language",
+   "object": "en",
+   "before": [
+    283,
+    5497
+   ],
+   "after": [
+    195,
+    4081
+   ],
+   "clean": [
+    283,
+    5497
+   ],
+   "worst_normal_week": 0.97,
+   "ratio": 0.74,
+   "step": 0.9,
+   "verdict": "признаков нет"
+  },
+  {
+   "kind": "language",
+   "object": "de",
+   "before": [
+    67,
+    962
+   ],
+   "after": [
+    54,
+    826
+   ],
+   "clean": [
+    67,
+    962
+   ],
+   "worst_normal_week": 0.68,
+   "ratio": 0.86,
+   "step": 1.06,
+   "verdict": "признаков нет"
+  },
+  {
+   "kind": "folder",
+   "object": "/guides/",
+   "before": [
+    197,
+    3779
+   ],
+   "after": [
+    163,
+    3470
+   ],
+   "clean": [
+    197,
+    3779
+   ],
+   "worst_normal_week": 0.99,
+   "ratio": 0.92,
+   "step": 1.08,
+   "verdict": "признаков нет"
+  },
+  {
+   "kind": "folder",
+   "object": "/blog/",
+   "before": [
+    108,
+    2289
+   ],
+   "after": [
+    60,
+    1192
+   ],
+   "clean": [
+    108,
+    2289
+   ],
+   "worst_normal_week": 0.85,
+   "ratio": 0.52,
+   "step": 0.64,
+   "verdict": "признаки удара"
+  },
+  {
+   "kind": "folder",
+   "object": "/tools/",
+   "before": [
+    45,
+    358
+   ],
+   "after": [
+    26,
+    212
+   ],
+   "clean": [
+    45,
+    358
+   ],
+   "worst_normal_week": 0.66,
+   "ratio": 0.59,
+   "step": 1.19,
+   "verdict": "признаков нет",
+   "note": "упало без ступени в день апдейта"
+  },
+  {
+   "kind": "country",
+   "object": "deu",
+   "before": [
+    144,
+    2358
+   ],
+   "after": [
+    103,
+    1831
+   ],
+   "clean": [
+    144,
+    2358
+   ],
+   "worst_normal_week": 0.96,
+   "ratio": 0.78,
+   "step": 0.91,
+   "verdict": "признаков нет"
+  },
+  {
+   "kind": "country",
+   "object": "usa",
+   "before": [
+    126,
+    2102
+   ],
+   "after": [
+    97,
+    1541
+   ],
+   "clean": [
+    126,
+    2102
+   ],
+   "worst_normal_week": 0.95,
+   "ratio": 0.73,
+   "step": 0.92,
+   "verdict": "признаков нет"
+  },
+  {
+   "kind": "country",
+   "object": "gbr",
+   "before": [
+    84,
+    1324
+   ],
+   "after": [
+    62,
+    1008
+   ],
+   "clean": [
+    84,
+    1324
+   ],
+   "worst_normal_week": 0.92,
+   "ratio": 0.76,
+   "step": 0.91,
+   "verdict": "признаков нет"
+  },
+  {
+   "kind": "country",
+   "object": "est",
+   "before": [
+    64,
+    1027
+   ],
+   "after": [
+    47,
+    762
+   ],
+   "clean": [
+    64,
+    1027
+   ],
+   "worst_normal_week": 0.96,
+   "ratio": 0.74,
+   "step": 0.86,
+   "verdict": "признаков нет"
+  },
+  {
+   "kind": "page",
+   "object": "https://example.com/en/blog/gear-list-2026/",
+   "before": [
+    30,
+    804
+   ],
+   "after": [
+    16,
+    404
+   ],
+   "clean": [
+    30,
+    804
+   ],
+   "worst_normal_week": 0.96,
+   "ratio": 0.5,
+   "step": 0.62,
+   "verdict": "просадка"
+  },
+  {
+   "kind": "page",
+   "object": "https://example.com/en/guides/layering/",
+   "before": [
+    29,
+    735
+   ],
+   "after": [
+    30,
+    714
+   ],
+   "clean": [
+    29,
+    735
+   ],
+   "worst_normal_week": 0.98,
+   "ratio": 0.97,
+   "step": 1.11,
+   "verdict": "признаков нет"
+  },
+  {
+   "kind": "page",
+   "object": "https://example.com/en/guides/tent-pitching/",
+   "before": [
+    46,
+    721
+   ],
+   "after": [
+    45,
+    735
+   ],
+   "clean": [
+    46,
+    721
+   ],
+   "worst_normal_week": 0.95,
+   "ratio": 1.02,
+   "step": 1.17,
+   "verdict": "признаков нет"
+  },
+  {
+   "kind": "page",
+   "object": "https://example.com/en/guides/water-filter/",
+   "before": [
+    15,
+    570
+   ],
+   "after": [
+    15,
+    576
+   ],
+   "clean": [
+    15,
+    570
+   ],
+   "worst_normal_week": 0.98,
+   "ratio": 1.01,
+   "step": 1.2,
+   "verdict": "признаков нет"
+  },
+  {
+   "kind": "page",
+   "object": "https://example.com/en/guides/map-reading/",
+   "before": [
+    52,
+    490
+   ],
+   "after": [
+    18,
+    169
+   ],
+   "clean": [
+    52,
+    490
+   ],
+   "worst_normal_week": 0.98,
+   "ratio": 0.34,
+   "step": 0.4,
+   "verdict": "просадка"
+  },
+  {
+   "kind": "page",
+   "object": "https://example.com/en/blog/rain-gear/",
+   "before": [
+    10,
+    458
+   ],
+   "after": [
+    7,
+    225
+   ],
+   "clean": [
+    10,
+    458
+   ],
+   "worst_normal_week": 0.98,
+   "ratio": 0.49,
+   "step": 0.6,
+   "verdict": "просадка"
+  },
+  {
+   "kind": "page",
+   "object": "https://example.com/en/guides/knots/",
+   "before": [
+    7,
+    404
+   ],
+   "after": [
+    7,
+    412
+   ],
+   "clean": [
+    7,
+    404
+   ],
+   "worst_normal_week": 0.94,
+   "ratio": 1.02,
+   "step": 1.24,
+   "verdict": "признаков нет"
+  },
+  {
+   "kind": "page",
+   "object": "https://example.com/de/blog/winterwanderung/",
+   "before": [
+    33,
+    375
+   ],
+   "after": [
+    19,
+    232
+   ],
+   "clean": [
+    33,
+    375
+   ],
+   "worst_normal_week": 0.2,
+   "ratio": 0.62,
+   "step": 0.82,
+   "verdict": "признаков нет",
+   "note": "упало без ступени в день апдейта"
+  },
+  {
+   "kind": "page",
+   "object": "https://example.com/en/blog/winter-hike/",
+   "before": [
+    15,
+    328
+   ],
+   "after": [
+    7,
+    160
+   ],
+   "clean": [
+    15,
+    328
+   ],
+   "worst_normal_week": 0.98,
+   "ratio": 0.49,
+   "step": 0.59,
+   "verdict": "просадка"
+  },
+  {
+   "kind": "page",
+   "object": "https://example.com/en/blog/trail-food/",
+   "before": [
+    20,
+    324
+   ],
+   "after": [
+    11,
+    171
+   ],
+   "clean": [
+    20,
+    324
+   ],
+   "worst_normal_week": 0.94,
+   "ratio": 0.53,
+   "step": 0.63,
+   "verdict": "просадка"
+  },
+  {
+   "kind": "page",
+   "object": "https://example.com/de/guides/zelt-aufbauen/",
+   "before": [
+    24,
+    303
+   ],
+   "after": [
+    25,
+    310
+   ],
+   "clean": [
+    24,
+    303
+   ],
+   "worst_normal_week": 0.94,
+   "ratio": 1.02,
+   "step": 1.22,
+   "verdict": "признаков нет"
+  }
+ ]
+}

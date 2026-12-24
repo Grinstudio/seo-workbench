@@ -1,0 +1,259 @@
+{
+ "site": "example",
+ "snapshot": "2026-12-22",
+ "crawled": 25,
+ "sitemap": 23,
+ "ok_html": 21,
+ "sitemap_not_crawled": 1,
+ "robots_home_allowed": {
+  "GPTBot": false,
+  "OAI-SearchBot": true,
+  "ChatGPT-User": true,
+  "ClaudeBot": true,
+  "Claude-SearchBot": true,
+  "Claude-User": true,
+  "PerplexityBot": true,
+  "Google-Extended": true,
+  "Googlebot": true,
+  "Bingbot": true,
+  "Applebot-Extended": true,
+  "CCBot": false
+ },
+ "inlinks": {
+  "https://example.com/en/guides/tent-pitching/": 20,
+  "https://example.com/about/": 20,
+  "https://example.com/en/blog/gear-list-2026/": 20,
+  "https://example.com/": 20,
+  "https://example.com/en/guides/layering/": 1,
+  "https://example.com/de/guides/zelt-aufbauen/": 1,
+  "https://example.com/en/guides/knots/": 1,
+  "https://example.com/en/blog/winter-hike/": 1,
+  "https://example.com/en/guides/first-aid-kit/": 1,
+  "https://example.com/en/blog/removed-post/": 1,
+  "https://example.com/en/blog/rain-gear/": 1,
+  "https://example.com/en/guides/water-filter/": 1,
+  "https://example.com/en/guides/broken/": 1,
+  "https://example.com/en/guides/map-reading/": 1,
+  "https://example.com/en/blog/old-post/": 1,
+  "https://example.com/en/tools/pace-calculator/": 1,
+  "https://example.com/en/blog/old-gear/": 1,
+  "https://example.com/en/blog/rain-gear-2025/": 1,
+  "https://example.com/en/blog/canonical-dup/": 1,
+  "https://example.com/de/guides/schichten/": 1,
+  "https://example.com/de/blog/winterwanderung/": 1,
+  "https://example.com/de/blog/alt-seite/": 1
+ },
+ "issues": {
+  "sitemap_not_200": [
+   "https://example.com/en/blog/old-post/",
+   "https://example.com/en/blog/removed-post/"
+  ],
+  "redirect_chain": [
+   [
+    "https://example.com/en/blog/old-gear/",
+    [
+     301,
+     301
+    ]
+   ]
+  ],
+  "non_200": [
+   [
+    "https://example.com/en/blog/removed-post/",
+    404,
+    "https://example.com/en/blog/removed-post/"
+   ],
+   [
+    "https://example.com/en/guides/broken/",
+    "ERR",
+    null
+   ]
+  ],
+  "h1_not_one": [
+   [
+    "https://example.com/about/",
+    0
+   ],
+   [
+    "https://example.com/en/blog/rain-gear/",
+    2
+   ]
+  ],
+  "few_body_words": [
+   [
+    "https://example.com/about/",
+    120
+   ],
+   [
+    "https://example.com/contact/",
+    60
+   ]
+  ],
+  "jsonld_none": [
+   "https://example.com/contact/"
+  ],
+  "orphan": [
+   "https://example.com/contact/",
+   "https://example.com/en/blog/trail-food/",
+   "https://example.com/en/tools/packing-list/"
+  ],
+  "faq_not_visible": [
+   [
+    "https://example.com/en/guides/tent-pitching/",
+    "Can you pitch a tent in the rain?"
+   ]
+  ],
+  "data_nosnippet": [
+   [
+    "https://example.com/en/guides/layering/",
+    2
+   ]
+  ],
+  "desc_long": [
+   [
+    "https://example.com/en/guides/layering/",
+    215
+   ]
+  ],
+  "hreflang_no_return": [
+   [
+    "https://example.com/en/guides/layering/",
+    "de",
+    "https://example.com/de/guides/schichten/"
+   ]
+  ],
+  "snippet_limited": [
+   [
+    "https://example.com/en/guides/water-filter/",
+    "max-snippet:50"
+   ],
+   [
+    "https://example.com/en/blog/trail-food/",
+    "nosnippet"
+   ]
+  ],
+  "title_duplicate": [
+   [
+    "https://example.com/en/guides/map-reading/",
+    "Hiking guides | NordTrail"
+   ],
+   [
+    "https://example.com/en/guides/knots/",
+    "Hiking guides | NordTrail"
+   ]
+  ],
+  "desc_missing": [
+   "https://example.com/en/guides/knots/"
+  ],
+  "article_author_missing": [
+   [
+    "https://example.com/en/blog/winter-hike/",
+    "[{\"@id\": \"#nobody\"}]"
+   ]
+  ],
+  "jsonld_invalid": [
+   "https://example.com/en/blog/trail-food/"
+  ],
+  "article_author_not_visible": [
+   [
+    "https://example.com/en/blog/trail-food/",
+    "Mara Field"
+   ]
+  ],
+  "title_long": [
+   [
+    "https://example.com/en/blog/gear-list-2026/",
+    77
+   ]
+  ],
+  "article_date_mismatch": [
+   [
+    "https://example.com/en/blog/gear-list-2026/",
+    "article 2026-11-02, page 2026-12-01"
+   ]
+  ],
+  "canonical_elsewhere": [
+   [
+    "https://example.com/en/blog/canonical-dup/",
+    "https://example.com/en/blog/gear-list-2026/"
+   ]
+  ],
+  "article_date_missing": [
+   "https://example.com/en/blog/rain-gear/"
+  ],
+  "desc_duplicate": [
+   "https://example.com/en/tools/pace-calculator/",
+   "https://example.com/en/tools/packing-list/"
+  ],
+  "sitemap_noindex": [
+   "https://example.com/de/blog/alt-seite/"
+  ],
+  "links_to_redirect_or_error": [
+   [
+    "https://example.com/en/blog/winter-hike/",
+    "https://example.com/en/blog/removed-post/",
+    404
+   ],
+   [
+    "https://example.com/en/blog/trail-food/",
+    "https://example.com/en/guides/broken/",
+    "ERR"
+   ],
+   [
+    "https://example.com/en/blog/gear-list-2026/",
+    "https://example.com/en/blog/old-post/",
+    [
+     301
+    ]
+   ],
+   [
+    "https://example.com/en/blog/gear-list-2026/",
+    "https://example.com/en/blog/old-gear/",
+    [
+     301,
+     301
+    ]
+   ]
+  ],
+  "near_duplicate": [
+   {
+    "n": 3,
+    "similarity": 0.77,
+    "urls": [
+     "https://example.com/en/blog/canonical-dup/",
+     "https://example.com/en/blog/gear-list-2026/",
+     "https://example.com/en/tools/packing-list/"
+    ],
+    "clicks": 426,
+    "impressions": 11970
+   }
+  ],
+  "sitemap_zero_impressions": [
+   "https://example.com/about/",
+   "https://example.com/contact/",
+   "https://example.com/en/guides/archive-2019/"
+  ],
+  "gsc_page_not_in_sitemap": [
+   [
+    "https://example.com/en/tag/hiking/",
+    416
+   ]
+  ]
+ },
+ "psi": [
+  {
+   "url": "https://example.com/",
+   "lab_score": 91,
+   "field_scope": "origin",
+   "lcp_ms": 2100,
+   "inp_ms": 140,
+   "cls_x100": 3,
+   "field_verdict": "FAST"
+  },
+  {
+   "url": "https://example.com/en/guides/tent-pitching/",
+   "lab_score": 78,
+   "field_scope": null
+  }
+ ]
+}

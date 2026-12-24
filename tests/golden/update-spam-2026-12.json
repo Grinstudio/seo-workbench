@@ -1,0 +1,320 @@
+{
+ "site": "example",
+ "snapshot": "2026-12-22",
+ "update": {
+  "name": "spam-2026-12",
+  "type": "spam",
+  "released": "2026-12-08",
+  "completed": "2026-12-09"
+ },
+ "before": "2026-12-01..2026-12-07",
+ "after": "2026-12-10..2026-12-16",
+ "clean": "2026-11-25..2026-12-01",
+ "last_day": "2026-12-19",
+ "after_ready": true,
+ "overlaps": [
+  "core-2026-12"
+ ],
+ "segments": [
+  {
+   "kind": "site",
+   "object": "example.com",
+   "before": [
+    308,
+    5166
+   ],
+   "after": [
+    314,
+    5188
+   ],
+   "clean": [
+    314,
+    5180
+   ],
+   "worst_normal_week": 0.9,
+   "ratio": 1.0,
+   "step": 1.12,
+   "verdict": "признаков нет"
+  },
+  {
+   "kind": "language",
+   "object": "en",
+   "before": [
+    195,
+    4071
+   ],
+   "after": [
+    196,
+    4097
+   ],
+   "clean": [
+    195,
+    4081
+   ],
+   "worst_normal_week": 0.88,
+   "ratio": 1.01,
+   "step": 1.12,
+   "verdict": "признаков нет"
+  },
+  {
+   "kind": "language",
+   "object": "de",
+   "before": [
+    48,
+    822
+   ],
+   "after": [
+    54,
+    822
+   ],
+   "clean": [
+    54,
+    826
+   ],
+   "worst_normal_week": 0.68,
+   "ratio": 1.0,
+   "step": 1.08,
+   "verdict": "признаков нет"
+  },
+  {
+   "kind": "folder",
+   "object": "/guides/",
+   "before": [
+    156,
+    3468
+   ],
+   "after": [
+    162,
+    3498
+   ],
+   "clean": [
+    163,
+    3470
+   ],
+   "worst_normal_week": 0.94,
+   "ratio": 1.01,
+   "step": 1.13,
+   "verdict": "признаков нет"
+  },
+  {
+   "kind": "folder",
+   "object": "/blog/",
+   "before": [
+    60,
+    1182
+   ],
+   "after": [
+    59,
+    1174
+   ],
+   "clean": [
+    60,
+    1192
+   ],
+   "worst_normal_week": 0.74,
+   "ratio": 0.99,
+   "step": 1.09,
+   "verdict": "признаков нет"
+  },
+  {
+   "kind": "country",
+   "object": "deu",
+   "before": [
+    104,
+    1869
+   ],
+   "after": [
+    106,
+    1817
+   ],
+   "clean": [
+    103,
+    1831
+   ],
+   "worst_normal_week": 0.91,
+   "ratio": 0.97,
+   "step": 1.15,
+   "verdict": "признаков нет"
+  },
+  {
+   "kind": "country",
+   "object": "usa",
+   "before": [
+    92,
+    1515
+   ],
+   "after": [
+    94,
+    1556
+   ],
+   "clean": [
+    97,
+    1541
+   ],
+   "worst_normal_week": 0.86,
+   "ratio": 1.03,
+   "step": 1.2,
+   "verdict": "признаков нет"
+  },
+  {
+   "kind": "country",
+   "object": "gbr",
+   "before": [
+    61,
+    1067
+   ],
+   "after": [
+    62,
+    1053
+   ],
+   "clean": [
+    62,
+    1008
+   ],
+   "worst_normal_week": 0.88,
+   "ratio": 0.99,
+   "step": 1.08,
+   "verdict": "признаков нет"
+  },
+  {
+   "kind": "country",
+   "object": "est",
+   "before": [
+    44,
+    796
+   ],
+   "after": [
+    46,
+    770
+   ],
+   "clean": [
+    47,
+    762
+   ],
+   "worst_normal_week": 0.87,
+   "ratio": 0.97,
+   "step": 1.09,
+   "verdict": "признаков нет"
+  },
+  {
+   "kind": "page",
+   "object": "https://example.com/en/guides/tent-pitching/",
+   "before": [
+    44,
+    751
+   ],
+   "after": [
+    44,
+    743
+   ],
+   "clean": [
+    45,
+    735
+   ],
+   "worst_normal_week": 0.95,
+   "ratio": 0.99,
+   "step": 1.09,
+   "verdict": "признаков нет"
+  },
+  {
+   "kind": "page",
+   "object": "https://example.com/en/guides/layering/",
+   "before": [
+    31,
+    727
+   ],
+   "after": [
+    33,
+    728
+   ],
+   "clean": [
+    30,
+    714
+   ],
+   "worst_normal_week": 0.98,
+   "ratio": 1.0,
+   "step": 1.15,
+   "verdict": "признаков нет"
+  },
+  {
+   "kind": "page",
+   "object": "https://example.com/en/guides/water-filter/",
+   "before": [
+    13,
+    548
+   ],
+   "after": [
+    16,
+    581
+   ],
+   "clean": [
+    15,
+    576
+   ],
+   "worst_normal_week": 0.95,
+   "ratio": 1.06,
+   "step": 1.17,
+   "verdict": "признаков нет"
+  },
+  {
+   "kind": "page",
+   "object": "https://example.com/en/blog/gear-list-2026/",
+   "before": [
+    17,
+    405
+   ],
+   "after": [
+    15,
+    382
+   ],
+   "clean": [
+    16,
+    404
+   ],
+   "worst_normal_week": 0.71,
+   "ratio": 0.94,
+   "step": 1.03,
+   "verdict": "признаков нет"
+  },
+  {
+   "kind": "page",
+   "object": "https://example.com/en/guides/knots/",
+   "before": [
+    7,
+    405
+   ],
+   "after": [
+    7,
+    417
+   ],
+   "clean": [
+    7,
+    412
+   ],
+   "worst_normal_week": 0.94,
+   "ratio": 1.03,
+   "step": 1.21,
+   "verdict": "признаков нет"
+  },
+  {
+   "kind": "page",
+   "object": "https://example.com/de/guides/zelt-aufbauen/",
+   "before": [
+    21,
+    311
+   ],
+   "after": [
+    23,
+    316
+   ],
+   "clean": [
+    25,
+    310
+   ],
+   "worst_normal_week": 0.94,
+   "ratio": 1.02,
+   "step": 1.11,
+   "verdict": "признаков нет"
+  }
+ ]
+}
