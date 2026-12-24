@@ -3,6 +3,15 @@
 A read-only command-line workbench for the SEO of a small site: it pulls Google Search Console
 data, crawls the site from its sitemap, and turns both into short, ranked reports.
 
+## In plain words
+
+Google shows a site owner thousands of numbers, but not what to fix first. This tool downloads those
+numbers, walks through the site like a search engine, and writes a short list: these pages are close to
+the first page of results, these are losing visitors, these compete with each other.
+
+Useful for a small business site, a freelancer or an agency that wants the same check every week without
+a paid SEO suite, and wants to see how each number was made.
+
 ## Problem
 
 Search Console shows what happened, not what to do first. For a site of a few hundred pages
@@ -26,6 +35,19 @@ flowchart LR
 Pull commands write CSV, JSON and JSONL into one folder per day. Report commands only read
 that folder; the analysis modules under `src/seo_workbench/analysis/` are pure functions with
 no network or file access, and rendering is kept apart from computation.
+
+## Why it is built this way
+
+- **First download, then think.** Pulling data and analysing it are separate steps with a dated folder
+  between them. A report can be repeated without calling Google again, and last month can be compared with
+  today.
+- **Code counts, not a language model.** Every number comes from a rule in the source, so the same snapshot
+  gives the same report. An AI assistant can help to read the result, but it does not invent the figures.
+- **The site is compared with itself.** Expected click rates come from the site's own queries, because
+  an average from the whole internet says little about one small site.
+- **Easy to test.** The analysis functions take data and return data. They need no network and no
+  credentials, and whole reports are compared with saved ones.
+- **Careful with the site.** The tool only reads. It obeys robots.txt by default and limits its own speed.
 
 ## Quick start (synthetic data, no credentials)
 
