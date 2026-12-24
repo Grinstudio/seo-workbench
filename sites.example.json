@@ -1,0 +1,9 @@
+{
+ "sites": {
+  "example": {
+   "domain": "example.com",
+   "gsc": "sc-domain:example.com",
+   "brand": ["nordtrail", "nord trail"]
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "_doc": "Google ranking updates that `seo-workbench update` compares around. Source: https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history, open each incident. released = the date in its 'Released ...' line, NOT 'Incident began' (that can be a pre-announcement weeks earlier); completed = 'The rollout was complete as of ...'. Dates are US/Pacific, the same day boundaries as GSC. A pre-announced update has no released date and is ignored until it has one.",
+ "checked": "2026-12-22",
+ "updates": [
+  {"name": "core-2027-01", "type": "core", "preannounced": "2026-12-16", "released": null, "completed": null, "focus": "how content is evaluated, including freshness, for longer and more complex questions"},
+  {"name": "spam-2026-12", "type": "spam", "released": "2026-12-08", "completed": "2026-12-09"},
+  {"name": "core-2026-12", "type": "core", "preannounced": "2026-11-24", "released": "2026-12-02", "completed": "2026-12-18", "focus": "relevance for longer and more complex questions, personalized results"},
+  {"name": "core-2026-11", "type": "core", "released": "2026-11-10", "completed": "2026-11-24"},
+  {"name": "spam-2026-09", "type": "spam", "released": "2026-09-24", "completed": "2026-10-08"},
+  {"name": "spam-2026-08", "type": "spam", "released": "2026-08-18", "completed": "2026-08-21"},
+  {"name": "spam-2026-06", "type": "spam", "released": "2026-06-24", "completed": "2026-06-26"},
+  {"name": "core-2026-05", "type": "core", "released": "2026-05-21", "completed": "2026-06-02"},
+  {"name": "core-2026-03", "type": "core", "released": "2026-03-27", "completed": "2026-04-08"},
+  {"name": "spam-2026-03", "type": "spam", "released": "2026-03-24", "completed": "2026-03-25"}
+ ]
+}
