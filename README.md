@@ -130,4 +130,4 @@ method and the rules. The refactor into this package was checked against the out
 
 ## Licence
 
-To be decided. <!-- TODO-LICENCE -->
+[MIT](LICENSE)
